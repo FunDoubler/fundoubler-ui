@@ -2,7 +2,7 @@
 
 ## Canonical docs
 
-https://docs.fundoubler.com/docs/design (repo: sibling `fundoubler-docs`). MCP: `https://stage.docs.fundoubler.com/api/mcp` (Auth0 OAuth).
+https://docs.fundoubler.com/docs/design (repo: sibling `fundoubler-docs`). MCP: `https://stage.docs.fundoubler.com/api/` (Auth0 OAuth).
 
 ## Topic map
 
