@@ -3,7 +3,6 @@ import type { ComponentProps, ReactNode } from "react";
 type SharedProps = {
 	dark?: boolean;
 	secondary?: boolean;
-	showArrow?: boolean;
 	className?: string;
 	children: ReactNode;
 };
@@ -32,24 +31,17 @@ function classes(dark: boolean, secondary: boolean, className: string) {
 export function Button({
 	dark = false,
 	secondary = false,
-	showArrow = true,
 	className = "",
 	children,
 	...rest
 }: ButtonProps) {
 	const classNames = classes(dark, secondary, className);
-	const content = (
-		<>
-			<span>{children}</span>
-			{showArrow ? <span aria-hidden="true">↗</span> : null}
-		</>
-	);
 
 	if ("href" in rest && typeof rest.href === "string") {
 		const { href, ...anchorRest } = rest;
 		return (
 			<a className={classNames} href={href} {...anchorRest}>
-				{content}
+				{children}
 			</a>
 		);
 	}
@@ -65,7 +57,7 @@ export function Button({
 			type={buttonRest.type ?? "button"}
 			{...buttonRest}
 		>
-			{content}
+			{children}
 		</button>
 	);
 }

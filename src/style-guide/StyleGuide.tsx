@@ -227,7 +227,7 @@ export function StyleGuide() {
 						<div className="sg-component__head">
 							<h3>Button</h3>
 							<Copyable
-								value={`import { Button } from "@fundoubler/ui";\n\n<Button>Primary</Button>\n<Button dark>Dark</Button>\n<Button secondary>Secondary</Button>\n<Button className="button--ghost">Ghost</Button>\n<Button showArrow href="/contact-us">Link</Button>`}
+								value={`import { Button } from "@fundoubler/ui";\n\n<Button>Primary</Button>\n<Button dark>Dark</Button>\n<Button secondary>Secondary</Button>\n<Button className="button--ghost">Ghost</Button>\n<Button href="/contact-us">Link</Button>`}
 								label="Copy Button usage"
 							>
 								<code>Copy usage</code>
@@ -246,15 +246,10 @@ export function StyleGuide() {
 									Ghost
 								</Button>
 							</div>
-							<Button type="button" showArrow>
-								With arrow
-							</Button>
 							<Button type="button" disabled>
 								Disabled
 							</Button>
-							<Button href="/contact-us" showArrow>
-								As link
-							</Button>
+							<Button href="/contact-us">As link</Button>
 						</div>
 					</article>
 

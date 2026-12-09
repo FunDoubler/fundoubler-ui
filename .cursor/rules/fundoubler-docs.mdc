@@ -1,0 +1,22 @@
+---
+description: Canonical FunDoubler docs — read and update when contracts change
+alwaysApply: true
+---
+
+# FunDoubler documentation
+
+Canonical docs live in the sibling repo **`fundoubler-docs`** (`content/docs/`), served at https://docs.fundoubler.com · MCP https://stage.docs.fundoubler.com/api/mcp
+
+- Do **not** add long guides under this repo (`docs/` folders are retired).
+- Prefer the **fundoubler-docs** MCP (`list_pages` / `get_page` / `search`) or read `../fundoubler-docs/content/docs/` when the clone is available.
+- Topic map for this repo: see **AGENTS.md**.
+
+## When you must update docs
+
+If you change any of: external/play APIs, Auth0/roles, host/join/play-bridge, scanner/vouchers/stamps, game contracts, env/deploy topology — in the **same change** (or a linked PR in `fundoubler-docs`):
+
+1. Find/update the matching MDX under `../fundoubler-docs/content/docs/`
+2. Keep OpenAPI live on portal — do not fork the schema into docs
+3. Mention the docs URL(s) in the PR description
+
+PR checkbox: docs updated / N/A.
